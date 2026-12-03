@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rolo.thinkpad-pointer",
+  "name": "ThinkPad Pointer",
+  "version": "1.0.0",
+  "author": "rolo",
+  "description": "Set per-device pointer speed and acceleration, plus trackpad natural scrolling.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "PointerWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "ThinkPad Pointer",
+    "description": "Per-device mouse, TrackPoint, and trackpad settings.",
+    "category": "Hardware",
+    "allowMultiple": false
+  }
+}
