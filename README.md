@@ -8,6 +8,16 @@ An Omarchy bar widget for independent per-device pointer tuning:
 - Saved device names remain selectable while disconnected; settings take effect
   when that device reconnects.
 
+## Installation
+
+```bash
+omarchy plugin add https://github.com/robertorolo/rolo-thinkpad-pointer.git --enable
+```
+
+This installs the plugin and enables the widget in the bar.
+
+## Usage
+
 Click the mouse-icon bar button, choose a device category, and use the arrows to switch
 between devices in that category. Sensitivity ranges from `-1.00` to `1.00`.
 Acceleration is selectable as Adaptive or Flat (1:1); Hyprland does not expose a
